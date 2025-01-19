@@ -1,3 +1,7 @@
+## Shortcut
+
+Using the new labwc https://labwc.github.io/labwc-config.5.html
+
 ## Changelog
 
 ### 2024-01-17
