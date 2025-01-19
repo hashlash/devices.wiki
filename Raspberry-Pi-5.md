@@ -8,4 +8,4 @@
 > 
 > In the unlikely event that labwc causes problems, you can switch back to Wayfire using the raspi-config command-line tool.
 > 
-> For more information, see (our blog post](https://www.raspberrypi.com/news/a-new-release-of-raspberry-pi-os/).
+> For more information, see [our blog post](https://www.raspberrypi.com/news/a-new-release-of-raspberry-pi-os/).
