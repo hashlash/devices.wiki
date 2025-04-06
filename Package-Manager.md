@@ -27,6 +27,11 @@ Description: Transitional package - chromium-browser -> chromium snap
  chromium-browser is now replaced by the chromium snap.
 ```
 
+## AppImage
+
+- https://www.reddit.com/r/linux/comments/199w5vm/why_do_people_prefer_flatpaks_over_appimages/
+- https://www.reddit.com/r/linux/comments/urlvao/why_do_a_lot_of_people_advocate_for_appimages/
+
 ## Snap
 
 - loopback device
@@ -34,3 +39,9 @@ Description: Transitional package - chromium-browser -> chromium snap
 ## Flatpak
 
 https://flatpak.org/setup/
+
+## Homebrew
+
+- https://docs.brew.sh/Homebrew-on-Linux
+- https://www.reddit.com/r/linux/comments/l0hrhe/maybe_homebrew_is_the_best_platform_independent/
+- https://forums.linuxmint.com/viewtopic.php?t=378967
