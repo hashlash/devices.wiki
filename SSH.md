@@ -1,0 +1,1 @@
+Break from stuck ssh: `~` + `.` https://askubuntu.com/a/29952
