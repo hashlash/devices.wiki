@@ -1,0 +1,1 @@
+https://caddyserver.com/docs/running#restart-on-crash
