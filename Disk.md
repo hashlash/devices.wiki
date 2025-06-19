@@ -4,7 +4,13 @@ MAJ:MIN https://www.kernel.org/doc/Documentation/admin-guide/devices.txt
 
 ## fdisk
 
-### vs gdisk for GPT aware:
+### gpt support
+
+#### history
+
+- gpt support addition on [v2.23](https://github.com/util-linux/util-linux/blob/master/Documentation/releases/v2.23-ReleaseNotes) https://github.com/util-linux/util-linux/commit/766d5156c43b784700d28d1c1141008b2bf35ed7
+
+#### gdisk comparison
 
 - cannot set some flags (usually not needed)?
 
