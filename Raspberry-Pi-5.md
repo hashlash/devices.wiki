@@ -2,6 +2,12 @@
 
 Using the new labwc https://labwc.github.io/labwc-config.5.html
 
+## Lock
+
+```
+dm-tool lock
+```
+
 ## Changelog
 
 ### 2024-01-17
