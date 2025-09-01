@@ -8,6 +8,16 @@ Using the new labwc https://labwc.github.io/labwc-config.5.html
 dm-tool lock
 ```
 
+## Locale
+
+```
+sudo dpkg-reconfigure locales
+```
+
+https://medium.com/@life-is-short-so-enjoy-it/raspberry-pi-how-to-change-locale-629fae7a0f47
+
+https://forums.raspberrypi.com/viewtopic.php?t=379158
+
 ## Changelog
 
 ### 2024-01-17
