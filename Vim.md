@@ -1,1 +1,2 @@
 - alt+i: toggle floating terminal
+- `"+y` or `"*y`: yank / copy to system clipboard
