@@ -16,3 +16,19 @@ Docker Hub have [static vulnerability scanning](https://docs.docker.com/docker-h
 The vulnerable package can be fixed by updating the package on the Dockerfile.
 
 Because of how Docker Hub allow [mutable tags](https://docs.docker.com/docker-hub/repos/manage/hub-images/immutable-tags/#enable-immutable-tags) by default, rebuilding a Dockerfile sometimes in the future might update the base image to the one that already have the vulnerability fix. But we might want to pin the [image digest](https://docs.docker.com/reference/dockerfile/#from) using `<image>@sha256:<digest>`.
+
+## Networking
+
+### Limit Internet Access
+
+Checking
+
+```console
+$ # internet access allowed
+$ docker run --rm alpine:3.24.1 nc -zv hub.docker.com 443
+hub.docker.com (172.64.144.69:443) open
+
+$ # internet access disabled
+$ docker run --rm alpine:3.24.1 nc -zv hub.docker.com 443
+nc: hub.docker.com (172.64.144.69:4433): Operation timed out
+```
