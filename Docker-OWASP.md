@@ -21,6 +21,12 @@ Because of how Docker Hub allow [mutable tags](https://docs.docker.com/docker-hu
 
 ### Limit Internet Access
 
+The simplest way is to disable networking altogether using the [`none`](https://docs.docker.com/engine/network/drivers/none/) network.
+
+```console
+$ docker run --rm --network none alpine:3.24.1
+```
+
 Checking
 
 ```console
