@@ -33,8 +33,12 @@ Checking
 $ # internet access allowed
 $ docker run --rm alpine:3.24.1 nc -zv hub.docker.com 443
 hub.docker.com (172.64.144.69:443) open
+$ sudo docker run --rm alpine:3.24.1 nc -zv 8.8.8.8 443
+8.8.8.8 (8.8.8.8:443) open
 
 $ # internet access disabled
-$ docker run --rm alpine:3.24.1 nc -zv hub.docker.com 443
-nc: hub.docker.com (172.64.144.69:4433): Operation timed out
+$ docker run --rm --network none alpine:3.24.1 nc -zv hub.docker.com 443
+nc: bad address 'hub.docker.com'
+$ docker run --rm --network none alpine:3.24.1 nc -zv 8.8.8.8 443
+nc: 8.8.8.8 (8.8.8.8:443): Network unreachable
 ```
