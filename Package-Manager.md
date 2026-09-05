@@ -27,6 +27,10 @@ Description: Transitional package - chromium-browser -> chromium snap
  chromium-browser is now replaced by the chromium snap.
 ```
 
+## dpkg
+
+https://www.cyberciti.biz/faq/debian-ubuntu-linux-find-package-installed-updated-date/
+
 ## AppImage
 
 - https://www.reddit.com/r/linux/comments/199w5vm/why_do_people_prefer_flatpaks_over_appimages/
