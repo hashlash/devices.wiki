@@ -13,3 +13,9 @@
 - https://wiki.nftables.org/wiki-nftables/index.php/Main_differences_with_iptables
 
 ## nftables
+
+List ruleset
+
+```
+nft list ruleset
+```
