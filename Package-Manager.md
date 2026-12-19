@@ -27,6 +27,13 @@ Description: Transitional package - chromium-browser -> chromium snap
  chromium-browser is now replaced by the chromium snap.
 ```
 
+### extrepo
+
+Debian tool for additional external repo.
+
+- https://manpages.debian.org/trixie/extrepo/extrepo.1p.en.html
+- https://salsa.debian.org/extrepo-team/extrepo-data/-/tree/master/repos/debian?ref_type=heads
+
 ## dpkg
 
 https://www.cyberciti.biz/faq/debian-ubuntu-linux-find-package-installed-updated-date/
